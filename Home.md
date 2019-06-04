@@ -14,6 +14,8 @@ The simple method of connecting to the BBB is:
 
 In some cases, you may have to do some extra work to properly configure the USB connection on your computer's end.  Here's what it may look like on a mac:
 
+![](https://github.com/Tympan/Cape4all/wiki/BBB_connect_RNDIS.png)
+
 ### Complicated Method
 If the simple version doesn't work, there's an alternate way (tested on PC only), which involves first connecting to the BBB using the default (not Mahalia) operating system:
 
